@@ -1,0 +1,15 @@
+# Docker
+data/
+*.log
+
+# Node
+node_modules/
+npm-debug.log
+
+# Python virtual envs
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
